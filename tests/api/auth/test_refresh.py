@@ -4,6 +4,7 @@ import allure
 from utils.exceptions import ApiError
 from utils.constants import HTTPStatus
 
+
 @allure.epic("Auth API")
 @allure.feature("Refresh токенов")
 class TestRefreshPositive:
@@ -19,16 +20,24 @@ class TestRefreshPositive:
         expires_in = response.get("expiresIn")
 
         soft_assert.assert_true(isinstance(access_token, str) and len(access_token) > 0,
-                                f"accessToken должен быть непустой строкой, получено: {access_token!r}")
+                                "accessToken должен быть непустой строкой")
         soft_assert.assert_true(isinstance(expires_in, int) and expires_in > 0,
-                                f"expiresIn должен быть непустой строкой, получено: {expires_in!r}")
+                                "expiresIn должен быть положительным целым числом")
 
 
 @allure.epic("Auth API")
 @allure.feature("Refresh токенов")
 class TestRefreshNegative:
+    """
+    Негативные сценарии refresh.
+
+    Контракт API не различает отсутствие и неверное значение refresh-токена:
+    оба сценария возвращают 401 с сообщением "Неверный токен".
+    """
+
     REFRESH_WITHOUT_TOKEN_STATUS_CODE = HTTPStatus.UNAUTHORIZED
     REFRESH_INVALID_TOKEN_STATUS_CODE = HTTPStatus.UNAUTHORIZED
+
     UNAUTHORIZED_ERROR_MESSAGE = "Неверный токен"
 
     @allure.story("Негативные сценарии")
