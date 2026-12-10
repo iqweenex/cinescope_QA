@@ -21,7 +21,7 @@ class TestRefreshPositive:
 
         soft_assert.assert_true(isinstance(access_token, str) and len(access_token) > 0,
                                 "accessToken должен быть непустой строкой")
-        soft_assert.assert_true(isinstance(expires_in, int) and expires_in > 0,
+        soft_assert.assert_true(type(expires_in) is int and expires_in > 0,
                                 "expiresIn должен быть положительным целым числом")
 
 
