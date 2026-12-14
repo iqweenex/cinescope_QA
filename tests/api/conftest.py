@@ -63,7 +63,7 @@ def registered_user(auth_service_anonym, test_user_credentials) -> dict:
     email = test_user_credentials["email"]
     password = test_user_credentials["password"]
 
-    Logger.info(f"Регистрация тестового пользователя: login={login}, email={email}")
+    Logger.info(f"Регистрация тестового пользователя")
 
     response = auth_service_anonym.register_user(
         RegisterRequest(
@@ -73,7 +73,7 @@ def registered_user(auth_service_anonym, test_user_credentials) -> dict:
         )
     )
 
-    Logger.info(f"Тестовый пользователь зарегистрирован {email}")
+    Logger.info(f"Тестовый пользователь зарегистрирован")
 
     return {
         "login": login,
@@ -88,7 +88,7 @@ def logged_in_user(auth_service_anonym, registered_user) -> dict:
     login = registered_user["login"]
     password = registered_user["password"]
 
-    Logger.info(f"Авторизация тестового пользователя: login={login}")
+    Logger.info(f"Авторизация тестового пользователя")
 
     login_response = auth_service_anonym.login_user(
         LoginRequest(

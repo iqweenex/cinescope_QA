@@ -1,5 +1,3 @@
-import json
-import curlify
 import requests
 from requests import Session
 from logger.logger import Logger
@@ -10,12 +8,11 @@ from utils.exceptions import ApiError
 def log_response(func):
     def _log_response(*args, **kwargs) -> requests.Response:
         response = func(*args, **kwargs)
-        Logger.info(f"Request: {curlify.to_curl(response.request)}")
-        body = json.dumps(response.json(), indent=2, ensure_ascii=False) if JsonUtils.is_json(
-            response.text) else response.text
-        Logger.info(f"Response status code='{response.status_code}', elapsed_time='{response.elapsed}'\n{body}\n")
 
-        # Если статус-код >= 400 — выбрасываем ApiError
+        Logger.info(f"{response.request.method}:\n"
+                    f"Status code='{response.status_code}'\n"
+                    f"elapsed_time='{response.elapsed}'")
+
         if response.status_code >= 400:
             error_data = response.json() if JsonUtils.is_json(response.text) else {"message": response.text}
             error_messages = error_data.get("message", [error_data.get("error", response.text)])
