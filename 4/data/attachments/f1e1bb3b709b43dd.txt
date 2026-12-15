@@ -1,0 +1,3 @@
+[2026-12-15 07:00:40,071 - INFO] - POST:
+Status code='400'
+elapsed_time='0:00:00.145855'

@@ -1,0 +1,11 @@
+INFO     Logger:logger.py:29 Регистрация тестового пользователя
+INFO     Logger:logger.py:29 POST:
+Status code='201'
+elapsed_time='0:00:00.845272'
+INFO     Logger:logger.py:29 Тестовый пользователь зарегистрирован
+INFO     Logger:logger.py:29 POST:
+Status code='200'
+elapsed_time='0:00:00.309192'
+INFO     Logger:logger.py:29 Soft assert condition
+INFO     Logger:logger.py:29 Soft assert equal
+INFO     Logger:logger.py:29 Soft assert equal
