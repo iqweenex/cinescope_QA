@@ -97,7 +97,7 @@ jobs:
           path: allure-results
 
       - name: Allure Report action
-        uses: simple-elf/allure-report-action@v1
+        uses: simple-elf/allure-report-action@v1.15
         if: always()
         with:
           allure_results: allure-results
