@@ -1,0 +1,9 @@
+[2026-12-15 07:07:13,747 - INFO] - Авторизация тестового пользователя
+[2026-12-15 07:07:14,069 - INFO] - POST:
+Status code='200'
+elapsed_time='0:00:00.320668'
+[2026-12-15 07:07:14,606 - INFO] - GET:
+Status code='200'
+elapsed_time='0:00:00.535686'
+[2026-12-15 07:07:14,606 - INFO] - Soft assert condition
+[2026-12-15 07:07:14,606 - INFO] - Soft assert condition

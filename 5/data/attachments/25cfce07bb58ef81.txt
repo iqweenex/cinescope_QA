@@ -1,0 +1,15 @@
+INFO     Logger:logger.py:29 Регистрация пользователя: email=6391d05324b34927b1ad8c803ad8b4d9@example.com, login=6391d05324b34927b1ad8c803ad8b4d9
+INFO     Logger:logger.py:29 POST:
+Status code='201'
+elapsed_time='0:00:00.364899'
+INFO     Logger:logger.py:29 Создан пользователь:
+ id=b2fb82af-fba6-45aa-8a28-288651b61cc7
+email=6391d05324b34927b1ad8c803ad8b4d9@example.com
+login=6391d05324b34927b1ad8c803ad8b4d9
+INFO     Logger:logger.py:29 Soft assert condition
+INFO     Logger:logger.py:29 Soft assert equal
+INFO     Logger:logger.py:29 Soft assert equal
+INFO     Logger:logger.py:29 Soft assert equal
+INFO     Logger:logger.py:29 Soft assert condition
+INFO     Logger:logger.py:29 Soft assert condition
+INFO     Logger:logger.py:29 Soft assert condition
