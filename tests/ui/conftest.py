@@ -1,10 +1,11 @@
 import pytest
-from playwright.sync_api import Playwright, Browser, BrowserContext, Page
-from logger.logger import Logger
+from playwright.sync_api import Browser, BrowserContext, Page, Playwright
+
 from config import Config
 from frontend.pages.auth.auth_page import AuthPage
 from frontend.pages.movies_page.main_movies_page import MainPage
 from frontend.pages.movies_page.movie_page import MoviePage
+from logger.logger import Logger
 
 
 @pytest.fixture(scope="session")

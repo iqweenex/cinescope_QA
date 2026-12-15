@@ -1,5 +1,6 @@
 from pydantic import BaseModel, ConfigDict
 from pydantic.alias_generators import to_camel
+
 from backend.api.services.auth.user_admin.models.admin_user_response import UserResponse
 
 

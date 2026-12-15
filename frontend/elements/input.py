@@ -1,5 +1,7 @@
-from playwright.sync_api import TimeoutError, Error
+from playwright.sync_api import Error, TimeoutError
+
 from logger.logger import Logger
+
 from .base_element import BaseElement
 
 

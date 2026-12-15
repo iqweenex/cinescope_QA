@@ -1,9 +1,10 @@
-import pytest
 import allure
+import pytest
+
 from backend.api.services.auth.client.models.register_request import RegisterRequest
 from logger.logger import Logger
-from utils.exceptions import ApiError
 from utils.constants import HTTPStatus
+from utils.exceptions import ApiError
 
 
 @allure.epic("Auth API")

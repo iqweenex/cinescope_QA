@@ -1,8 +1,9 @@
 import requests
 from requests import Session
+
 from logger.logger import Logger
-from utils.json_utils import JsonUtils
 from utils.exceptions import ApiError
+from utils.json_utils import JsonUtils
 
 
 def log_response(func):

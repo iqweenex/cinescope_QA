@@ -1,6 +1,7 @@
 from playwright.sync_api import Page
-from frontend.pages.base_page import BasePage
+
 from frontend.elements.button import Button
+from frontend.pages.base_page import BasePage
 
 
 class BaseMoviesPage(BasePage):

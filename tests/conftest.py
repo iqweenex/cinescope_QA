@@ -1,9 +1,11 @@
 import time
+
 import pytest
 import requests
-from playwright.sync_api import sync_playwright, Playwright
-from logger.logger import Logger
+from playwright.sync_api import Playwright, sync_playwright
+
 from backend.api.services.auth.auth_service import AuthService
+from logger.logger import Logger
 
 
 def wait_for_service(url: str, name_service: str, timeout: int = 180, interval: int = 2):

@@ -30,10 +30,13 @@ env/
 .coverage
 htmlcov/
 allure-results/
+allure-report/
+gh-pages/
 
-# Логи
+# Логи и кэш
 logs/
 *.log
+.ruff_cache/
 
 # OS
 .DS_Store
