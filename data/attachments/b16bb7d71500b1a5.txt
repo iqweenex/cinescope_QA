@@ -1,0 +1,15 @@
+[2026-12-15 05:33:24,900 - INFO] - Регистрация пользователя: email=4fa2fb0c3ae14b548a21c11d10dfb028@example.com, login=4fa2fb0c3ae14b548a21c11d10dfb028
+[2026-12-15 05:33:25,267 - INFO] - POST:
+Status code='201'
+elapsed_time='0:00:00.365672'
+[2026-12-15 05:33:25,267 - INFO] - Создан пользователь:
+ id=eb525243-084a-4f9c-98c4-35fad000004a
+email=4fa2fb0c3ae14b548a21c11d10dfb028@example.com
+login=4fa2fb0c3ae14b548a21c11d10dfb028
+[2026-12-15 05:33:25,268 - INFO] - Soft assert condition
+[2026-12-15 05:33:25,268 - INFO] - Soft assert equal
+[2026-12-15 05:33:25,268 - INFO] - Soft assert equal
+[2026-12-15 05:33:25,268 - INFO] - Soft assert equal
+[2026-12-15 05:33:25,268 - INFO] - Soft assert condition
+[2026-12-15 05:33:25,268 - INFO] - Soft assert condition
+[2026-12-15 05:33:25,268 - INFO] - Soft assert condition

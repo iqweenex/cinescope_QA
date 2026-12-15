@@ -1,0 +1,1 @@
+[2026-12-15 05:33:17,676 - INFO] - Waiting for 'Auth Microservice' during '180' seconds
