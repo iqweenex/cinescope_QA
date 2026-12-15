@@ -1,12 +1,13 @@
-import pytest
 from uuid import uuid4
+
+import pytest
 from faker import Faker
-from logger.logger import Logger
-from utils.api_utils import ApiUtils
+
 from backend.api.services.auth.auth_service import AuthService
 from backend.api.services.auth.client.models.login_request import LoginRequest
 from backend.api.services.auth.client.models.register_request import RegisterRequest
-from config import Config
+from logger.logger import Logger
+from utils.api_utils import ApiUtils
 from utils.soft_assert import SoftAssert
 
 faker = Faker()
@@ -63,7 +64,7 @@ def registered_user(auth_service_anonym, test_user_credentials) -> dict:
     email = test_user_credentials["email"]
     password = test_user_credentials["password"]
 
-    Logger.info(f"Регистрация тестового пользователя")
+    Logger.info("Регистрация тестового пользователя")
 
     response = auth_service_anonym.register_user(
         RegisterRequest(
@@ -73,7 +74,7 @@ def registered_user(auth_service_anonym, test_user_credentials) -> dict:
         )
     )
 
-    Logger.info(f"Тестовый пользователь зарегистрирован")
+    Logger.info("Тестовый пользователь зарегистрирован")
 
     return {
         "login": login,
@@ -88,7 +89,7 @@ def logged_in_user(auth_service_anonym, registered_user) -> dict:
     login = registered_user["login"]
     password = registered_user["password"]
 
-    Logger.info(f"Авторизация тестового пользователя")
+    Logger.info("Авторизация тестового пользователя")
 
     login_response = auth_service_anonym.login_user(
         LoginRequest(

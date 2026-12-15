@@ -1,11 +1,12 @@
 import uuid
 
-import pytest
 import allure
+import pytest
 from faker import Faker
+
 from backend.api.services.auth.client.models.login_request import LoginRequest
-from utils.exceptions import ApiError
 from utils.constants import HTTPStatus
+from utils.exceptions import ApiError
 
 faker = Faker()
 

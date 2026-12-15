@@ -1,4 +1,5 @@
-from playwright.sync_api import Page, Locator, TimeoutError, Error
+from playwright.sync_api import Locator, Page, TimeoutError
+
 from logger.logger import Logger
 
 

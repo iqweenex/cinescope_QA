@@ -1,6 +1,7 @@
 from playwright.sync_api import Page
-from frontend.pages.base_page import BasePage
+
 from frontend.elements.base_element import BaseElement as Label
+from frontend.pages.base_page import BasePage
 
 
 class AuthPage(BasePage):

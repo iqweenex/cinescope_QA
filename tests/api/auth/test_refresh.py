@@ -1,8 +1,10 @@
 import uuid
-import pytest
+
 import allure
-from utils.exceptions import ApiError
+import pytest
+
 from utils.constants import HTTPStatus
+from utils.exceptions import ApiError
 
 
 @allure.epic("Auth API")

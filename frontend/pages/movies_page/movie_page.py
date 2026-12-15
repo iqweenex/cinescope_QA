@@ -1,10 +1,11 @@
 from playwright.sync_api import Page
-from .base_movies_page import BaseMoviesPage
+
 from frontend.elements.button import Button
 from frontend.elements.input import Input
-from frontend.elements.label import Label
 from frontend.elements.web_element import WebElement
 from logger.logger import Logger
+
+from .base_movies_page import BaseMoviesPage
 
 
 class MoviePage(BaseMoviesPage):
